@@ -43,9 +43,6 @@ export function SiteNav() {
             );
           })}
         </ul>
-        <span className="rounded-full border border-amber-300 bg-amber-50 px-3 py-1 text-xs text-amber-800">
-          เดโม · ข้อมูลสังเคราะห์
-        </span>
       </nav>
     </header>
   );
